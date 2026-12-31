@@ -2,7 +2,7 @@
 
 **Created & Engineered by Mubarak Sule Mohammed**
 
-🔗 **Live Web App:** [Launch 0795 CS Studio](https://streamlit.app)
+🔗 **Live Web App:** [Launch 0795 CS Studio](https://mubarak-0795.streamlit.app/)
 
 ---
 
@@ -33,7 +33,7 @@ The platform is built around a decoupled three-layer data and presentation archi
 ---
 
 ## 📱 How Students Use It
-1. Visit the live portal: `https://streamlit.app`
+1. Visit the live portal: `https://mubarak-0795.streamlit.app/`
 2. Select a **Syllabus Topic** and choose the **Number of Questions** to practice.
 3. Answer the questions and tap **Check My Answers** to view your score and itemized answer key.
 4. *(Optional)* Tap your mobile browser menu (`⋮` on Android Chrome or `Share` on iOS Safari) and choose **Add to Home Screen** to install it as an app icon.
