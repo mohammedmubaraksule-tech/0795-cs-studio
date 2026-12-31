@@ -10,6 +10,7 @@ st.set_page_config(
     layout="centered"
 )
 
+
 # 2. EdTech Design System (Duolingo + Coursera Inspired)
 st.markdown("""
 <style>
@@ -149,13 +150,18 @@ st.markdown("""
         background-color: #61e002 !important;
     }
 
-    div.stButton > button[kind="secondary"] {
-        border: 2px solid #e5e7eb !important;
-        border-bottom: 3px solid #d1d5db !important;
+        div.stButton > button[kind="secondary"] {
+        background-color: #eff6ff !important;
+        color: #0056D2 !important;
+        border: 2px solid #bfdbfe !important;
+        border-bottom: 3px solid #93c5fd !important;
         border-radius: 12px !important;
-        font-weight: 700 !important;
-        color: #0f172a !important;
+        font-weight: 800 !important;
     }
+    div.stButton > button[kind="secondary"]:hover {
+        background-color: #dbeafe !important;
+    }
+
 </style>
 """, unsafe_allow_html=True)
 
@@ -210,8 +216,8 @@ if not questions:
     st.stop()
 
 # 5. Top Practice Control Bar
-# 5. Top Practice Control Bar
-topics = ["All Topics (Mixed)"] + sorted(list(set(q["topic"] for q in questions)))
+topics = ["All Topics (Mixed)"] + \
+    sorted(list(set(q["topic"] for q in questions)))
 col1, col2, col3 = st.columns([2.2, 1.3, 1.2], vertical_alignment="bottom")
 
 with col1:
@@ -235,8 +241,10 @@ with col2:
         step=5
     )
 
+
 with col3:
-    reshuffle_clicked = st.button("🔀 New Mix", use_container_width=True)
+    reshuffle_clicked = st.button(
+        "🔀 Shuffle New Questions", use_container_width=True)
 
 
 # 6. Session State Management
