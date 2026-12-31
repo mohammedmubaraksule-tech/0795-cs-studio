@@ -210,8 +210,8 @@ if not questions:
     st.stop()
 
 # 5. Top Practice Control Bar
-topics = ["All Topics (Mixed)"] + \
-    sorted(list(set(q["topic"] for q in questions)))
+# 5. Top Practice Control Bar
+topics = ["All Topics (Mixed)"] + sorted(list(set(q["topic"] for q in questions)))
 col1, col2, col3 = st.columns([2.2, 1.3, 1.2], vertical_alignment="bottom")
 
 with col1:
@@ -235,17 +235,9 @@ with col2:
         step=5
     )
 
-with col2:
-    num_questions = st.number_input(
-        f"2. Question Count (Max {max_available})",
-        min_value=1,
-        max_value=max_available,
-        value=default_count,
-        step=5
-    )
-
 with col3:
     reshuffle_clicked = st.button("🔀 New Mix", use_container_width=True)
+
 
 # 6. Session State Management
 current_config = (selected_topic, num_questions)
