@@ -44,3 +44,5 @@ The platform is built around a decoupled three-layer data and presentation archi
 **Mubarak Sule Mohammed**  
 *Creator, Data Architect & Lead Developer — 0795 CS Studio*  
 GitHub: [@mohammedmubaraksule-tech](https://github.com)
+Portfolio: [mohammedmubaraksule-tech.github.io](https://github.io).
+
