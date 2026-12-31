@@ -6,7 +6,7 @@ import os
 # 1. Page Configuration
 st.set_page_config(
     page_title="0795 CS Studio • Mubarak Sule Mohammed",
-    page_icon="⚡",
+    page_icon="icon.jpg",
     layout="centered"
 )
 
