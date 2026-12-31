@@ -223,7 +223,17 @@ else:
     topic_pool = [q for q in questions if q["topic"] == selected_topic]
 
 max_available = len(topic_pool)
-default_count = min(15, max_available)
+max_selectable = min(50, max_available)
+default_count = min(15, max_selectable)
+
+with col2:
+    num_questions = st.number_input(
+        f"2. Question Count (Max {max_selectable})",
+        min_value=1,
+        max_value=max_selectable,
+        value=default_count,
+        step=5
+    )
 
 with col2:
     num_questions = st.number_input(
